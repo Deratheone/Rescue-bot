@@ -173,4 +173,4 @@ Power: 5V supply for motors, 3.3V for sensors
 
 ---
 
-*"Innovation in robotics isn't just about technology—it's about saving lives and making the world safer for everyone."*
+*"Innovation in robotics isn't just about technology—it's about saving lives and making the world better for everyone."*
